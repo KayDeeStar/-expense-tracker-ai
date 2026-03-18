@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd C:/Projects/expense-tracker-ai && npm install 2>&1)",
+      "Bash(cd C:/Projects/expense-tracker-ai && node -e \"const pkg=require\\('./node_modules/next/package.json'\\); console.log\\(pkg.version\\)\")",
+      "Bash(cd C:/Projects/expense-tracker-ai && npx tsc --noEmit 2>&1)",
+      "Bash(cd C:/Projects/expense-tracker-ai && npm run build 2>&1)",
+      "Bash(cd C:/Projects/expense-tracker-ai && npm run dev)",
+      "Bash(cmd.exe /c \"taskkill /PID 17172 /F\")",
+      "Bash(cmd.exe /c \"taskkill /PID 17172 /F 2>&1\")",
+      "Bash(cmd.exe /c \"taskkill /PID 17172 /F\" 2>&1; echo \"exit: $?\")",
+      "Bash(cmd /c \"taskkill /PID 17172 /F\")"
+    ]
+  }
+}
